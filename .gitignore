@@ -1,0 +1,20 @@
+# Ignore node_modules and build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Ignore Test files
+coverage/
+reports/
+.stryker-tmp/
+
+# Ignore environment files
+.env
+.env.*
+!.env.example
+
+# Ignore Operational System and Editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.log
