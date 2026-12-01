@@ -1,0 +1,6 @@
+FROM node:26-alpine
+RUN apk add --no-cache openssl
+WORKDIR /app
+USER node
+EXPOSE 3000
+CMD ["npm", "run", "start:dev"]
