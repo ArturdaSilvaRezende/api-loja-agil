@@ -1,3 +1,4 @@
+# Imagem de desenvolvimento: só o necessário para rodar o Node, Git e o Prisma
 FROM node:26-alpine
 RUN apk add --no-cache openssl
 WORKDIR /app
